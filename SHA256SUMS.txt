@@ -1,2 +1,2 @@
-e96a1b8b26f113a657d453a15c9469fedd2f8c1a48a4ae91f279b6129625da7a  NotchoraSetup.exe
-94e67636d9178cec9601bb2c0e9fd141ab0b3e1430a70e8075fe52dc2219d591  Notchora-v1.0.0-win-x64.zip
+e6b63cab5ca1b63b7a29bc56ca63eaaec8de2ef5c626baa709f8cbcc486da385  NotchoraSetup.exe
+de5e7b048632d333806a35fbc209b1f24aab26a860e1e8b8c51b5016eb4c2ff7  Notchora-v1.0.0-win-x64.zip
