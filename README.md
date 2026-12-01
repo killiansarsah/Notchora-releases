@@ -27,8 +27,8 @@ Get-FileHash -Algorithm SHA256 .\NotchoraSetup.exe
 
 | File Name | SHA-256 Checksum |
 | :--- | :--- |
-| `NotchoraSetup.exe` | `d7d943119fd13ef7375a264ebad0230b41aff5418095bd4b4b6904bf2e19bce0` |
-| `Notchora-v2.0.0-win-x64.zip` | `b8b38d32775a14a0c58f40d924948a51a309811a7169575461766122cec55662` |
+| `NotchoraSetup.exe` | `9ae06519c7b267cf046f7c0ce26016e4f9104f8f27d5d9e2f653eea283d0071d` |
+| `Notchora-v2.0.0-win-x64.zip` | `b663286ca6be0174a1de7298b8673c678b0ee649d19d2b7fbd45b1569ae85f4e` |
 
 Official checksum file: [`SHA256SUMS.txt`](SHA256SUMS.txt)
 
