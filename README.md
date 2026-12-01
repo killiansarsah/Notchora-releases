@@ -1,6 +1,6 @@
 ﻿# Notchora â€” Official Production Releases
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0--Genesis-blue.svg)](https://github.com/killiansarsah/Notchora-releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.1-blue.svg)](https://github.com/killiansarsah/Notchora-releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-black.svg)](https://github.com/killiansarsah/Notchora-releases)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-green.svg)](https://github.com/killiansarsah/Notchora-releases)
 
@@ -13,7 +13,7 @@ This repository contains official production distribution binaries, installers, 
 | Package | Format | File Size | Description |
 | :--- | :--- | :--- | :--- |
 | **[NotchoraSetup.exe](NotchoraSetup.exe)** | 1-Click Installer | ~57.8 MB | Recommended. Automatically installs Notchora to `%LocalAppData%\Programs\Notchora`, registers Start Menu & Desktop shortcuts, and provisions background helpers. |
-| **[Notchora-v1.0.0-win-x64.zip](Notchora-v1.0.0-win-x64.zip)** | Portable Archive | ~57.7 MB | Standalone portable bundle. Extract to any folder and run `Notchora.exe` directly without administrative elevation. |
+| **[Notchora-v1.0.1-win-x64.zip](Notchora-v1.0.1-win-x64.zip)** | Portable Archive | ~57.7 MB | Standalone portable bundle. Extract to any folder and run `Notchora.exe` directly without administrative elevation. |
 
 ---
 
@@ -27,14 +27,14 @@ Get-FileHash -Algorithm SHA256 .\NotchoraSetup.exe
 
 | File Name | SHA-256 Checksum |
 | :--- | :--- |
-| `NotchoraSetup.exe` | `c3c6cd081f1deb2e9252443b4c21f377b6c5988358384bcec459a373af5199cf` |
-| `Notchora-v1.0.0-win-x64.zip` | `ab18753c66b04addc0dde4bcde8ef12a0c32f6355b62080872ea4d5f565957e9` |
+| `NotchoraSetup.exe` | `414abd6056cb3cad01db9eac1eb097f7eb8a36d099c56d8a1d97334c09d4637a` |
+| `Notchora-v1.0.1-win-x64.zip` | `3cf32a85d6b4ef6a30dbf9867bcbb372e46998b323f7622908249ce06f03520c` |
 
 Official checksum file: [`SHA256SUMS.txt`](SHA256SUMS.txt)
 
 ---
 
-## What's New in v1.0.0 â€” Genesis Edition
+## What's New in v1.0.1
 
 ### Dynamic Island Engine & Spring Physics
 * **High-Fidelity Differential Spring Solver** ($k=360, c=27.5, \zeta=0.725$): Zero oscillation, instant interruption momentum preservation, and convergence in $\le 200\text{ ms}$.
