@@ -1,6 +1,6 @@
 ﻿# Notchora â€” Official Production Releases
 
-[![Release](https://img.shields.io/badge/Release-v1.0.1-blue.svg)](https://github.com/killiansarsah/Notchora-releases)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-blue.svg)](https://github.com/killiansarsah/Notchora-releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-black.svg)](https://github.com/killiansarsah/Notchora-releases)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-green.svg)](https://github.com/killiansarsah/Notchora-releases)
 
@@ -12,8 +12,8 @@ This repository contains official production distribution binaries, installers, 
 
 | Package | Format | File Size | Description |
 | :--- | :--- | :--- | :--- |
-| **[NotchoraSetup.exe](NotchoraSetup.exe)** | 1-Click Installer | ~57.8 MB | Recommended. Automatically installs Notchora to `%LocalAppData%\Programs\Notchora`, registers Start Menu & Desktop shortcuts, and provisions background helpers. |
-| **[Notchora-v1.0.1-win-x64.zip](Notchora-v1.0.1-win-x64.zip)** | Portable Archive | ~57.7 MB | Standalone portable bundle. Extract to any folder and run `Notchora.exe` directly without administrative elevation. |
+| **[NotchoraSetup.exe](NotchoraSetup.exe)** | 1-Click Installer | ~57.9 MB | Recommended. Automatically installs Notchora to `%LocalAppData%\Programs\Notchora`, registers Start Menu & Desktop shortcuts, and provisions background helpers. |
+| **[Notchora-v2.0.0-win-x64.zip](Notchora-v2.0.0-win-x64.zip)** | Portable Archive | ~57.7 MB | Standalone portable bundle. Extract to any folder and run `Notchora.exe` directly without administrative elevation. |
 
 ---
 
@@ -27,14 +27,14 @@ Get-FileHash -Algorithm SHA256 .\NotchoraSetup.exe
 
 | File Name | SHA-256 Checksum |
 | :--- | :--- |
-| `NotchoraSetup.exe` | `fc607f86556ac79f6420b777fed1bfa95685cb0cafe2c38f092dfaac746553ab` |
-| `Notchora-v1.0.1-win-x64.zip` | `bf9626c6ff9faaf1a16323d2b606369a7a598f02df067da9b7ac60fa505ffaa1` |
+| `NotchoraSetup.exe` | `7b1dd4fbc2fd2480bc2f103c957be17228343dee3ddcbf600ecf3e3aa179cc9c` |
+| `Notchora-v2.0.0-win-x64.zip` | `12942d5db46297ed6ccc984339768e391c0c80e07a5690dd1c6c417baac03b30` |
 
 Official checksum file: [`SHA256SUMS.txt`](SHA256SUMS.txt)
 
 ---
 
-## What's New in v1.0.1
+## What's New in v2.0.0
 
 ### Dynamic Island Engine & Spring Physics
 * **High-Fidelity Differential Spring Solver** ($k=360, c=27.5, \zeta=0.725$): Zero oscillation, instant interruption momentum preservation, and convergence in $\le 200\text{ ms}$.
